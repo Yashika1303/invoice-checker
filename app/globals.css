@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #10151c;
+  --color-muted: #5b6676;
+  --color-line: #dfe4ea;
+  --color-surface: #ffffff;
+  --color-canvas: #f4f6f9;
+  --color-brand: #1f4e79;
+  --color-pass: #15803d;
+  --color-review: #a16207;
+  --color-block: #b91c1c;
+}
+
+html,
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Tabular figures everywhere money appears, so columns line up. */
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
